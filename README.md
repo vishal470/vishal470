@@ -96,22 +96,24 @@
 
 ## 🧪 Projects
 
+## 🧪 Projects
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Moodify
-*React · Node.js · Express · MongoDB · Face API*
+### 📚 DocQuery Advanced RAG
+*Python · LangChain · Gemini · ChromaDB · BM25 · Cross-Encoder*
 
-Full-stack app that reads webcam input via Face API to detect mood in real time and recommend content accordingly. 10+ reusable React components, session/history storage in MongoDB, deployed on Vercel with a GitHub CI workflow.
+Terminal-based PDF Q&A app. Indexes PDFs into parent/child chunks, combines vector and BM25 search, reranks results, and generates cited answers with Gemini.
 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 QKart
-*React · React Router · Material UI · REST APIs*
+### 📄 PaperLens AI — Semantic Search Engine
+*Python · Streamlit · LangChain · Gemini · ChromaDB*
 
-Full-stack e-commerce app with auth, search, cart, and checkout across 5+ REST endpoints. Protected routing, form validation, debounced search, and real-time rendering via React Hooks. Deployed on Netlify.
+Upload a PDF and ask questions in natural language. PaperLens uses semantic search to retrieve relevant passages, then Gemini generates answers grounded in the document. Includes a modern Streamlit UI and persistent local vector storage.
 
 </td>
 </tr>
